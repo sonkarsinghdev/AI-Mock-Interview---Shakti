@@ -430,7 +430,7 @@ export default function App() {
           </button>
         </form>
         <p className="text-[10px] text-center mt-3 text-[#5A5A40]/40 uppercase tracking-widest font-medium">
-          Powered by Gemini AI • Professional Mock Interview
+         Professional Mock Interview . Created By Shakti
         </p>
       </footer>
     </div>
